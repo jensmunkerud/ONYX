@@ -1,0 +1,8 @@
+cache
+token.pickle
+main.spec
+tempCodeRunnerFile.py
+__pycache__
+.vscode
+build
+dist
